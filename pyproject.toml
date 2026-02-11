@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vid-tapping"
+version = "0.1.0"
+description = "Extract frames from video at a specified FPS"
+requires-python = ">=3.10"
+dependencies = [
+    "eva-decord>=0.6.0",
+    "numpy>=1.24",
+    "pillow>=10.0",
+]
+
+[project.scripts]
+vid-tapping = "vid_tapping.cli:main"
